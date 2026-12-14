@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dwell Vista Interior | Luxury Turnkey Interior Designer in Wakad & Hinjewadi, Pune</title>
+<meta name="description" content="Dwell Vista Interior by Sonali Jangam — bespoke turnkey 2BHK, 3BHK, 4BHK & commercial interiors in Wakad, Hinjewadi, Baner & PCMC, Pune. 4.9★ on Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F6F3EC;
+  --linen:#ECE7DD;
+  --obsidian:#11100E;
+  --esp:#1A1815;
+  --ink:#1B1917;
+  --stone:#625D56;
+  --brass:#C5A065;
+  --brass-light:#E2C490;
+  --sage:#4A5D50;
+  --line:rgba(27,25,23,.11);
+  --line-dark:rgba(246,243,236,.12);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px;background:var(--obsidian)}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:68px}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;line-height:1.06;margin:0}
+h2{font-size:clamp(2.2rem,5.4vw,3.8rem);letter-spacing:-.01em}
+em{font-style:italic;color:var(--brass)}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--sage);font-weight:600;margin-bottom:16px}
+.eyebrow::before{content:"";width:24px;height:1px;background:var(--brass)}
+
+/* Top Scroll Progress Bar */
+.progress-bar{position:fixed;top:0;left:0;height:2.5px;width:0;background:linear-gradient(90deg,var(--brass),var(--brass-light));z-index:200;transition:width .08s linear}
+
+/* Cinematic Intro Curtain */
+.preloader{position:fixed;inset:0;z-index:300;background:var(--obsidian);display:grid;place-items:center;color:var(--ivory);transition:transform .95s var(--ease),opacity .75s ease}
+.preloader.done{transform:translateY(-100%);pointer-events:none}
+.pre-inner{text-align:center}
+.pre-monogram{width:76px;height:76px;margin:0 auto 18px;animation:pulseGold 1.1s ease forwards}
+.pre-title{font-family:'Cormorant Garamond',serif;font-size:1.4rem;letter-spacing:.32em;text-transform:uppercase;opacity:0;transform:translateY(12px);animation:fadeUp .65s .15s var(--ease) forwards}
+.pre-line{width:160px;height:1px;background:rgba(255,255,255,.15);margin:18px auto 0;overflow:hidden;position:relative}
+.pre-line::after{content:"";position:absolute;inset:0;background:var(--brass);transform:translateX(-100%);animation:loadLine .85s .1s var(--ease) forwards}
+@keyframes loadLine{to{transform:translateX(0)}}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+@keyframes pulseGold{0%{opacity:0;transform:scale(.85)}100%{opacity:1;transform:scale(1)}}
+
+/* Buttons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--ink);padding:15px 28px;border-radius:99px;font-size:.86rem;font-weight:500;cursor:pointer;background:transparent;color:var(--ink);transition:transform .35s var(--ease),background .35s,border-color .35s,color .35s}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.22) 50%,transparent 80%);transform:translateX(-120%);transition:transform .75s var(--ease)}
+.btn:hover::after{transform:translateX(120%)}
+.btn:hover{transform:translateY(-2px)}
+.btn.gold{background:var(--brass);border-color:var(--brass);color:var(--obsidian);font-weight:600}
+.btn.gold:hover{background:var(--brass-light);border-color:var(--brass-light)}
+.btn.dark{background:var(--ink);color:var(--ivory)}
+.btn.dark:hover{background:var(--sage);border-color:var(--sage)}
+.btn.light-outline{border-color:rgba(246,243,236,.42);color:var(--ivory);backdrop-filter:blur(8px);background:rgba(17,16,14,.25)}
+.btn.light-outline:hover{background:var(--ivory);color:var(--obsidian);border-color:var(--ivory)}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:80;transition:background .45s var(--ease),border-color .45s,backdrop-filter .45s;padding-top:env(safe-area-inset-top,0px);color:var(--ivory)}
+header.solid{background:rgba(246,243,236,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line);color:var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px;font-size:.76rem;letter-spacing:.22em;font-weight:600;white-space:nowrap}
+.logo svg{width:38px;height:38px;flex-shrink:0}
+.links{display:flex;gap:30px;font-size:.85rem;font-weight:400;opacity:.92}
+.links a{position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.links a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{padding:11px 22px;font-size:.8rem}
+header:not(.solid) .nav-cta{background:var(--brass);border-color:var(--brass);color:var(--obsidian);font-weight:600}
+.burger{display:none;background:none;border:0;width:42px;height:42px;cursor:pointer;padding:0;color:inherit}
+.burger span{display:block;width:23px;height:1.5px;background:currentColor;margin:6px auto;transition:transform .35s var(--ease),opacity .25s}
+.burger.open span:nth-child(1){transform:translateY(3.75px) rotate(45deg)}
+.burger.open span:nth-child(2){transform:translateY(-3.75px) rotate(-45deg)}
+.drawer{display:none;flex-direction:column;padding:12px 24px 26px;background:var(--obsidian);color:var(--ivory);border-top:1px solid var(--line-dark)}
+.drawer a{padding:14px 0;border-bottom:1px solid var(--line-dark);font-size:.95rem}
+.drawer.open{display:flex}
+
+/* FULL-SCREEN CINEMATIC HERO (VIDEO REEL FEEL) */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 64px;background:var(--obsidian);color:var(--ivory);overflow:hidden}
+.hero-slides{position:absolute;top:-14%;bottom:0;left:0;right:0;z-index:0;will-change:transform}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease;overflow:hidden}
+.hero-slide.active{opacity:1}
+.hero-slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.hero-slide.active img{animation:kenBurns 8.5s ease-out forwards}
+.hero-slide:nth-child(even).active img{animation:kenBurnsAlt 8.5s ease-out forwards}
+@keyframes kenBurns{0%{transform:scale(1.14) translate3d(0,0,0)}100%{transform:scale(1.02) translate3d(-1.5%,-1%,0)}}
+@keyframes kenBurnsAlt{0%{transform:scale(1.03) translate3d(-1.2%,0,0)}100%{transform:scale(1.15) translate3d(1.2%,-1%,0)}}
+.hero-vignette{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(17,16,14,.62) 0%,rgba(17,16,14,.28) 38%,rgba(17,16,14,.78) 78%,rgba(17,16,14,.96) 100%)}
+.hero-grain{position:absolute;inset:0;z-index:2;opacity:.05;pointer-events:none;background-image:radial-gradient(#fff 1px,transparent 0);background-size:28px 28px}
+.hero-content{position:relative;z-index:4;width:100%}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:99px;background:rgba(246,243,236,.1);border:1px solid rgba(246,243,236,.2);backdrop-filter:blur(10px);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-light);margin-bottom:22px}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#59d98e;box-shadow:0 0 12px #59d98e;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(2.9rem,7.2vw,5.8rem);font-weight:300;line-height:1.01;letter-spacing:-.015em;margin-bottom:22px}
+.mask-line{display:block;overflow:hidden}
+.mask-line span{display:block;transform:translateY(105%);transition:transform 1s var(--ease)}
+body.ready .mask-line span{transform:none}
+.mask-line:nth-child(2) span{transition-delay:.12s}
+.mask-line:nth-child(3) span{transition-delay:.24s}
+.hero p{color:rgba(246,243,236,.8);max-width:540px;font-size:1.02rem;margin:0 0 30px;opacity:0;transform:translateY(18px);transition:.95s .38s var(--ease)}
+body.ready .hero p{opacity:1;transform:none}
+.cta{display:flex;gap:14px;flex-wrap:wrap;opacity:0;transform:translateY(18px);transition:.95s .5s var(--ease)}
+body.ready .cta{opacity:1;transform:none}
+
+/* Hero Reel HUD Card */
+.reel-hud{background:rgba(17,16,14,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(246,243,236,.16);border-radius:20px;padding:22px;justify-self:end;width:100%;max-width:340px;cursor:pointer;transition:border-color .3s}
+.reel-hud:hover{border-color:var(--brass)}
+.reel-top{display:flex;justify-content:space-between;align-items:center;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-light);margin-bottom:10px}
+.reel-name{font-family:'Cormorant Garamond',serif;font-size:1.55rem;line-height:1.15;margin-bottom:4px;min-height:2.2em}
+.reel-loc{font-size:.8rem;color:rgba(246,243,236,.68);margin-bottom:16px}
+.reel-bars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.reel-bar{height:3.5px;background:rgba(246,243,236,.2);border-radius:99px;overflow:hidden;cursor:pointer}
+.reel-bar i{display:block;height:100%;width:0;background:var(--brass-light)}
+.reel-bar.done i{width:100%}
+.reel-bar.active i{animation:reelFill 6s linear forwards}
+@keyframes reelFill{from{width:0}to{width:100%}}
+
+/* Infinite Luxury Marquee Strip */
+.marquee{background:var(--esp);color:var(--ivory);border-block:1px solid var(--line-dark);overflow:hidden;padding:18px 0;user-select:none}
+.marquee-track{display:flex;gap:42px;width:max-content;animation:marqueeMove 28s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-item{display:flex;align-items:center;gap:42px;font-family:'Cormorant Garamond',serif;font-size:1.25rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(246,243,236,.88);white-space:nowrap}
+.marquee-item::after{content:"✦";color:var(--brass);font-size:.8rem}
+@keyframes marqueeMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Animated Trust Counters */
+.metrics{background:var(--ivory);border-bottom:1px solid var(--line);padding:0}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.metric{padding:40px 24px;border-left:1px solid var(--line)}
+.metric:first-child{border-left:0}
+.metric b{display:block;font:300 clamp(2.1rem,3.6vw,3rem) 'Cormorant Garamond',serif;color:var(--ink);line-height:1}
+.metric b em{font-style:normal;color:var(--brass)}
+.metric span{display:block;margin-top:8px;font-size:.82rem;color:var(--stone)}
+
+/* Auto-Scrolling Visual Filmstrip Reel */
+.filmstrip-sec{background:var(--obsidian);color:var(--ivory);padding:86px 0;overflow:hidden}
+.filmstrip-sec .eyebrow{color:var(--brass-light)}
+.film-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:38px;flex-wrap:wrap}
+.film-head p{max-width:420px;color:rgba(246,243,236,.68);margin:0;font-size:.92rem}
+.film-track{display:flex;gap:20px;width:max-content;animation:filmRoll 38s linear infinite;padding:6px 0}
+.film-track:hover{animation-play-state:paused}
+@keyframes filmRoll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.film-card{position:relative;width:320px;height:410px;border-radius:16px;overflow:hidden;flex-shrink:0;cursor:pointer;border:1px solid rgba(255,255,255,.1)}
+.film-card img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.film-card:hover img{transform:scale(1.1)}
+.film-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,rgba(17,16,14,.88) 100%)}
+.film-cap{position:absolute;left:18px;right:18px;bottom:18px;z-index:2}
+.film-cap small{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-light);margin-bottom:4px}
+.film-cap h3{font-size:1.4rem;color:var(--ivory)}
+.film-cap span{font-size:.78rem;color:rgba(246,243,236,.7)}
+
+/* Interactive Before / After Transformation Slider */
+.ba-sec{background:var(--linen)}
+.ba-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:54px;align-items:center}
+.ba-box{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:16/11;box-shadow:0 24px 60px rgba(17,16,14,.14);user-select:none;touch-action:pan-y;cursor:ew-resize;background:var(--esp)}
+.ba-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba-before-wrap{position:absolute;inset:0;width:50%;overflow:hidden;border-right:1px solid rgba(255,255,255,.35)}
+.ba-before-wrap img{width:100%;max-width:none;height:100%;object-fit:cover}
+.ba-label{position:absolute;top:16px;padding:6px 14px;border-radius:99px;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(17,16,14,.65);color:var(--ivory);backdrop-filter:blur(8px);z-index:3}
+.ba-label.l{left:16px}.ba-label.r{right:16px;background:rgba(197,160,101,.9);color:var(--obsidian);font-weight:600}
+.ba-handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--brass-light);z-index:4;pointer-events:none}
+.ba-knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--ivory);color:var(--obsidian);display:grid;place-items:center;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.3);border:2px solid var(--brass)}
+.ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.ba-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.ba-points div{padding:16px;background:var(--ivory);border-radius:12px;border:1px solid var(--line)}
+.ba-points b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--ink)}
+.ba-points span{font-size:.8rem;color:var(--stone)}
+
+/* Portfolio Gallery with Curtain Reveal */
+.head{max-width:650px;margin-bottom:36px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.pill{border:1px solid var(--line);background:transparent;padding:10px 20px;border-radius:99px;font-size:.8rem;font-weight:500;cursor:pointer;color:var(--stone);transition:.3s var(--ease)}
+.pill.on,.pill:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink);transform:translateY(-1px)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{cursor:pointer;text-align:left;background:none;border:0;padding:0;color:inherit;display:block}
+.card.hide{display:none}
+.card .ph{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:14px;background:var(--linen)}
+.card .ph::after{content:"VIEW SPACE";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.9);opacity:0;padding:10px 18px;border-radius:99px;background:rgba(17,16,14,.72);color:var(--ivory);backdrop-filter:blur(8px);font-size:.66rem;letter-spacing:.22em;transition:.4s var(--ease)}
+.card:hover .ph::after{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover img{transform:scale(1.09)}
+.card small{display:block;margin-top:13px;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);font-weight:600}
+.card h3{font-size:1.32rem;margin:4px 0 3px}
+.card p{margin:0;font-size:.8rem;color:var(--stone)}
+
+/* Cinema Reveal Animations */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .95s var(--ease),transform .95s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.wipe{clip-path:inset(12% 0 0 0 round 16px);opacity:0;transform:scale(1.04);transition:clip-path 1.1s var(--ease),opacity .9s ease,transform 1.1s var(--ease)}
+.wipe.in{clip-path:inset(0 0 0 0 round 16px);opacity:1;transform:scale(1)}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:220;background:rgba(14,13,11,.96);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px;color:var(--ivory);touch-action:pan-y}
+.lb.open{display:flex;animation:lbIn .35s var(--ease)}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+.lb img{max-height:60vh;max-width:min(960px,92vw);border-radius:10px;object-fit:contain;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.lb .cap{text-align:center;margin-top:20px;max-width:540px}
+.lb .tag{color:var(--brass-light);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase}
+.lb h3{font-size:1.85rem;margin-top:6px}
+.lb p{margin:4px 0 16px;color:#b8b1a6;font-size:.9rem}
+.lb button{position:absolute;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#fff;width:48px;height:48px;border-radius:50%;font-size:1.35rem;cursor:pointer;transition:.25s}
+.lb button:hover{background:var(--brass);border-color:var(--brass);color:var(--obsidian)}
+.lb .x{top:calc(18px + env(safe-area-inset-top,0px));right:20px}
+.lb .pv{left:16px;top:50%;transform:translateY(-50%)}
+.lb .nx{right:16px;top:50%;transform:translateY(-50%)}
+.lb a.lb-cta{position:static;width:auto;height:auto;padding:11px 22px;font-size:.8rem;border-radius:99px}
+
+/* Interactive Estimator */
+.est{background:radial-gradient(circle at 80% 20%,rgba(197,160,101,.13),transparent 50%),var(--esp);color:var(--ivory)}
+.est .eyebrow{color:var(--brass-light)}
+.est-box{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+.step{margin-bottom:28px}
+.step h4{margin:0 0 12px;font:500 .76rem 'Plus Jakarta Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#bab2a6}
+.opts{display:flex;gap:9px;flex-wrap:wrap}
+.opt{border:1px solid rgba(246,243,236,.2);background:rgba(255,255,255,.02);color:var(--ivory);padding:11px 19px;border-radius:99px;font-size:.86rem;cursor:pointer;transition:.3s var(--ease)}
+.opt.on{background:var(--brass);border-color:var(--brass);color:var(--obsidian);font-weight:600;box-shadow:0 8px 24px rgba(197,160,101,.28)}
+.opt:hover:not(.on){border-color:var(--brass-light);transform:translateY(-1px)}
+.tier-d{font-size:.84rem;color:#c2bab0;margin-top:11px;min-height:1.5em}
+.result{background:rgba(255,255,255,.03);border:1px solid rgba(197,160,101,.48);border-radius:22px;padding:38px 30px;text-align:center;position:sticky;top:98px;backdrop-filter:blur(10px)}
+.result small{color:var(--brass-light);letter-spacing:.2em;text-transform:uppercase;font-size:.7rem}
+.price{font:300 clamp(2.5rem,5.5vw,3.7rem) 'Cormorant Garamond',serif;color:var(--ivory);margin:12px 0 8px;transition:transform .25s var(--ease)}
+.price.bump{transform:scale(1.06);color:var(--brass-light)}
+.result p{font-size:.82rem;color:#b8b1a6;margin:0 0 24px}
+
+/* Services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc-card{background:var(--linen);border:1px solid var(--line);border-radius:18px;padding:34px 28px;transition:transform .45s var(--ease),background .4s,box-shadow .45s}
+.svc-card:hover{transform:translateY(-6px);background:#fff;box-shadow:0 20px 44px rgba(17,16,14,.08)}
+.svc-card svg{width:34px;height:34px;stroke:var(--brass);fill:none;stroke-width:1.3;margin-bottom:20px}
+.svc-card h3{font-size:1.5rem;margin-bottom:9px}
+.svc-card p{margin:0;font-size:.88rem;color:var(--stone)}
+
+/* Studio Philosophy */
+.phil{background:var(--linen)}
+.split{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.phil-frame{position:relative;border-radius:220px 220px 20px 20px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 24px 56px rgba(17,16,14,.12)}
+.phil-frame img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.phil-frame:hover img{transform:scale(1.06)}
+.phil blockquote{font:italic 300 1.65rem/1.38 'Cormorant Garamond',serif;margin:24px 0;padding-left:20px;border-left:2px solid var(--brass);color:var(--ink)}
+.phil ul{padding:0;list-style:none;color:var(--stone);font-size:.94rem;margin:22px 0 0}
+.phil li{padding:8px 0 8px 26px;position:relative}
+.phil li::before{content:"✦";position:absolute;left:0;top:8px;color:var(--brass);font-size:.75rem}
+
+/* 4-Step Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.step-card{border-top:1px solid var(--ink);padding-top:24px;transition:transform .4s var(--ease)}
+.step-card:hover{transform:translateY(-4px)}
+.step-card b{font:300 3.2rem 'Cormorant Garamond',serif;color:var(--brass);line-height:1}
+.step-card h3{font-size:1.38rem;margin:10px 0 6px}
+.step-card p{margin:0;font-size:.88rem;color:var(--stone)}
+
+/* Testimonials & Areas */
+.testi-sec{background:var(--linen)}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tg figure{margin:0;background:var(--ivory);padding:32px;border-radius:18px;border:1px solid var(--line);transition:transform .4s var(--ease)}
+.tg figure:hover{transform:translateY(-4px)}
+.tg .st{color:var(--brass);letter-spacing:.22em;margin-bottom:12px;font-size:.86rem}
+.tg blockquote{margin:0 0 18px;font:400 1.28rem/1.42 'Cormorant Garamond',serif}
+.tg .st-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.tg .st-row .st{margin:0}
+.vtag{display:inline-flex;align-items:center;gap:5px;font-size:.64rem;letter-spacing:.08em;color:var(--sage);background:rgba(74,93,80,.09);border:1px solid rgba(74,93,80,.18);padding:3px 10px;border-radius:99px;font-weight:500}
+.tg figcaption{display:flex;align-items:center;gap:12px;font-size:.8rem;color:var(--stone)}
+.tg .av{width:42px;height:42px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;background:var(--esp);color:var(--brass-light);border:1px solid var(--brass);font:500 1rem 'Cormorant Garamond',serif;letter-spacing:.06em}
+.tg .who b{display:block;color:var(--ink);font-weight:600;font-size:.86rem}
+.tg .who small{display:block;font-size:.74rem;color:var(--stone)}
+.areas{display:flex;flex-wrap:wrap;gap:9px;margin-top:36px}
+.areas span{border:1px solid var(--line);background:var(--ivory);border-radius:99px;padding:9px 18px;font-size:.8rem;color:var(--stone)}
+
+/* FAQ */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;list-style:none;font:400 1.4rem 'Cormorant Garamond',serif;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brass);font-size:1.6rem;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--stone);font-size:.93rem}
+
+/* Footer */
+footer{background:var(--obsidian);color:var(--ivory);padding:92px 0 38px}
+.fgrid{display:grid;grid-template-columns:1.15fr 1fr;gap:56px}
+footer p{color:#b8b1a6;font-size:.94rem}
+footer .row{padding:14px 0;border-bottom:1px solid var(--line-dark);font-size:.94rem}
+footer .row span{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-light);margin-bottom:3px}
+.copy{margin-top:58px;padding-top:24px;border-top:1px solid var(--line-dark);font-size:.78rem;color:#8e877c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* Floating WhatsApp & Mobile Sticky Bar */
+.wa{position:fixed;right:24px;bottom:24px;z-index:70;width:56px;height:56px;border-radius:50%;background:var(--sage);display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.28);transition:transform .3s var(--ease)}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:26px;height:26px;fill:#fff}
+.bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:75;background:rgba(246,243,236,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:9px 14px calc(9px + env(safe-area-inset-bottom,0px));gap:10px}
+.bar a{flex:1;text-align:center;padding:13px;border-radius:99px;font-size:.86rem;font-weight:600;border:1px solid var(--ink)}
+.bar a+a{background:var(--sage);border-color:var(--sage);color:#fff}
+
+@media(max-width:980px){
+  .links,.nav-cta{display:none}.burger{display:block}
+  .hero{padding:110px 0 48px}
+  .hero-grid,.ba-grid,.est-box,.split,.fgrid{grid-template-columns:1fr;gap:34px}
+  .reel-hud{justify-self:start;max-width:100%}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .svc,.tg{grid-template-columns:1fr}
+  .steps,.metrics-grid{grid-template-columns:1fr 1fr}
+  .metric:nth-child(3){border-left:0}
+  .metric:nth-child(n+3){border-top:1px solid var(--line)}
+  .result{position:static}
+  section{padding:72px 0}
+  .wa{display:none}.bar{display:flex}
+  .film-card{width:260px;height:340px}
+}
+@media(max-width:520px){
+  .steps,.ba-points{grid-template-columns:1fr}
+  .grid{gap:14px}
+  .card h3{font-size:1.12rem}
+  .hero h1{font-size:2.65rem}
+}
+
+.est-meta{display:inline-block;padding:5px 14px;border-radius:99px;background:rgba(197,160,101,.14);color:var(--brass-light);font-size:.76rem;margin-bottom:14px}
+.est-scope{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-bottom:18px}
+.est-scope span{font-size:.72rem;padding:4px 10px;border-radius:99px;border:1px solid rgba(246,243,236,.16);color:#d2cbc0}
+</style>
+</head>
+<body>
+<div class="progress-bar" id="pbar"></div>
+
+<!-- Cinematic Preloader Curtain -->
+<div class="preloader" id="preloader">
+  <div class="pre-inner">
+    <svg class="pre-monogram" viewBox="0 0 60 60">
+      <circle cx="30" cy="30" r="28" fill="none" stroke="#C5A065" stroke-width="1.2"/>
+      <circle cx="30" cy="30" r="23" fill="none" stroke="#C5A065" stroke-width=".5" stroke-dasharray="3 3"/>
+      <text x="30" y="36" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="18" fill="#E2C490" letter-spacing="2">DVI</text>
+    </svg>
+    <div class="pre-title">Dwell Vista Interior</div>
+    <div class="pre-line"></div>
+  </div>
+</div>
+
+<!-- Header -->
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Dwell Vista Interior">
+      <svg viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="18.5" fill="none" stroke="#C5A065" stroke-width="1.2"/>
+        <circle cx="20" cy="20" r="15.2" fill="none" stroke="#C5A065" stroke-width=".5"/>
+        <text x="20" y="25" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="12.5" fill="#C5A065" letter-spacing="1.2">DVI</text>
+      </svg>
+      DWELL VISTA INTERIOR
+    </a>
+    <nav class="links">
+      <a href="#reel">Showreel</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#estimate">Cost Estimator</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn dark nav-cta" href="#estimate">Book Free Site Visit</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#reel">Showreel</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#estimate">Cost Estimator</a>
+    <a href="#services">Services</a>
+    <a href="#process">Process</a>
+    <a href="#contact">Contact</a>
+    <a href="#" data-wa target="_blank" rel="noopener" style="color:var(--brass-light);font-weight:600">Book Free Site Visit →</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- FULL-SCREEN CINEMATIC MOTION HERO -->
+<section class="hero">
+  <div class="hero-slides" id="heroSlides"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-grain"></div>
+  <div class="wrap hero-content">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-tag"><span class="live-dot"></span> Wakad · Hinjewadi · Pune · 4.9★ Rated</div>
+        <h1>
+          <span class="mask-line"><span>Spaces Crafted</span></span>
+          <span class="mask-line"><span>for How Pune</span></span>
+          <span class="mask-line"><span><em>Truly Lives.</em></span></span>
+        </h1>
+        <p>Bespoke turnkey 2BHK, 3BHK, 4BHK &amp; commercial interiors across Wakad and Hinjewadi — from sage modular kitchens and fluted bedrooms to Vastu-thoughtful pooja sanctuaries.</p>
+        <div class="cta">
+          <a class="btn gold" href="#estimate">Get Instant Cost Estimate →</a>
+          <a class="btn light-outline" href="#portfolio">Explore Projects</a>
+        </div>
+      </div>
+
+      <!-- Cinematic Reel Switcher HUD -->
+      <div class="reel-hud">
+        <div class="reel-top">
+          <span>Featured Reel</span>
+          <span id="reelCount">01 / 04</span>
+        </div>
+        <div class="reel-name" id="reelName">Contemporary Living &amp; Dining</div>
+        <div class="reel-loc" id="reelLoc">Wakad 3BHK · Turnkey Execution</div>
+        <div class="reel-bars" id="reelBars"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INFINITE MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Turnkey 2BHK &amp; 3BHK Interiors</span>
+    <span class="marquee-item">Wakad &amp; Hinjewadi Studio</span>
+    <span class="marquee-item">Bespoke Modular Kitchens</span>
+    <span class="marquee-item">4.9★ Google Rated</span>
+    <span class="marquee-item">Vastu Pooja Units &amp; Foyers</span>
+    <span class="marquee-item">45–60 Day Handover</span>
+    <span class="marquee-item">Turnkey 2BHK &amp; 3BHK Interiors</span>
+    <span class="marquee-item">Wakad &amp; Hinjewadi Studio</span>
+    <span class="marquee-item">Bespoke Modular Kitchens</span>
+    <span class="marquee-item">4.9★ Google Rated</span>
+    <span class="marquee-item">Vastu Pooja Units &amp; Foyers</span>
+    <span class="marquee-item">45–60 Day Handover</span>
+  </div>
+</div>
+
+<!-- ANIMATED METRICS STRIP -->
+<div class="metrics">
+  <div class="wrap metrics-grid reveal">
+    <div class="metric"><b><span class="cnt" data-to="4.9" data-dec="1">0</span><em>★</em></b><span>Verified Google Rating in Pune</span></div>
+    <div class="metric"><b><span class="cnt" data-to="100" data-dec="0">0</span><em>%</em></b><span>End-to-End Turnkey Execution</span></div>
+    <div class="metric"><b><span class="cnt" data-to="45" data-dec="0">0</span><em>–60</em></b><span>Days Typical Flat Handover</span></div>
+    <div class="metric"><b>Wakad</b><span>Quick Site Visits Across Hinjewadi &amp; PCMC</span></div>
+  </div>
+</div>
+
+<!-- AUTO-SCROLLING CINEMA FILMSTRIP SHOWREEL -->
+<section class="filmstrip-sec" id="reel">
+  <div class="wrap film-head reveal">
+    <div>
+      <div class="eyebrow">Signature Showreel</div>
+      <h2>Walk through our <em>crafted spaces</em></h2>
+    </div>
+    <p>Hover or tap any space to pause the reel and open the full-screen architectural preview.</p>
+  </div>
+  <div class="film-track" id="filmTrack"></div>
+</section>
+
+<!-- INTERACTIVE BEFORE / AFTER TRANSFORMATION -->
+<section class="ba-sec">
+  <div class="wrap ba-grid">
+    <div class="reveal">
+      <div class="eyebrow">Real Transformation</div>
+      <h2>From bare shell to <em>move-in luxury</em></h2>
+      <p style="color:var(--stone);margin-top:16px">Drag the slider to experience how Dwell Vista Interior converts standard builder flats in Wakad &amp; Hinjewadi into calm, storage-rich bespoke homes.</p>
+      <div class="ba-points">
+        <div><b>Zero Clutter</b><span>Concealed wiring &amp; seamless ceiling coves</span></div>
+        <div><b>Itemised Clarity</b><span>Written room-wise quotes before work begins</span></div>
+      </div>
+    </div>
+    <div class="ba-box wipe" id="baBox">
+      <img class="ba-img" data-k="living" alt="Finished luxury living room by Dwell Vista Interior">
+      <div class="ba-before-wrap" id="baBefore">
+        <img data-k="raw" alt="Unfinished raw builder shell flat before interiors">
+      </div>
+      <span class="ba-label l">Raw Builder Shell</span>
+      <span class="ba-label r">Dwell Vista Finish</span>
+      <div class="ba-handle" id="baHandle"><div class="ba-knob">⇄</div></div>
+      <input class="ba-range" id="baRange" type="range" min="8" max="92" value="50" aria-label="Before and after slider">
+    </div>
+  </div>
+</section>
+
+<!-- FILTERABLE PORTFOLIO GALLERY -->
+<section id="portfolio">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Selected Portfolio</div>
+      <h2>Homes we've <em>quietly</em> transformed</h2>
+    </div>
+    <div class="pills reveal" id="pills"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- PUNE HOME INTERIOR COST ESTIMATOR -->
+<section class="est" id="estimate">
+  <div class="wrap est-box">
+    <div class="reveal">
+      <div class="eyebrow">Instant Estimate</div>
+      <h2 style="color:var(--ivory);margin-bottom:34px">What will your <em>Pune home</em> cost?</h2>
+      <div class="step"><h4>1 · Property Type</h4><div class="opts" data-s="type"></div></div>
+      <div class="step"><h4>2 · Pune Location</h4><div class="opts" data-s="loc"></div></div>
+      <div class="step"><h4>3 · Design Finish Tier</h4><div class="opts" data-s="tier"></div><div class="tier-d" id="tierd"></div></div>
+    </div>
+    <div class="result reveal">
+      <small>Estimated Turnkey Budget</small>
+      <div class="price" id="price"></div>
+      <div class="est-meta" id="estMeta"></div>
+      <div class="est-scope" id="estScope"></div>
+      <p>Indicative range. Exact itemised quotation provided after free site measurement.</p>
+      <a class="btn gold" id="sendwa" href="#" target="_blank" rel="noopener">Send Estimate on WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">Signature Services</div>
+      <h2>Every room, <em>one</em> accountable studio</h2>
+    </div>
+    <div class="svc reveal">
+      <div class="svc-card"><svg viewBox="0 0 32 32"><path d="M4 15 16 5l12 10M7 13v14h18V13M13 27v-8h6v8"/></svg><h3>Full Home Turnkey Interiors</h3><p>Complete 2BHK, 3BHK and 4BHK interiors from civil modifications and false ceilings to final handover.</p></div>
+      <div class="svc-card"><svg viewBox="0 0 32 32"><path d="M4 8h24v18H4zM4 14h24M10 8v18M15 19h8"/></svg><h3>Modular Kitchens &amp; Utility</h3><p>L-shaped, parallel and island kitchens in acrylic, PU or laminate on BWP plywood / HDHMR carcasses with branded Hettich-class soft-close hardware.</p></div>
+      <div class="svc-card"><svg viewBox="0 0 32 32"><path d="M3 22h26v5H3zM6 22v-7h20v7M2 9h28M8 9v3M24 9v3"/></svg><h3>Living Rooms &amp; Cove Lighting</h3><p>Statement TV consoles, warm layered 3000K lighting, fluted accent walls and curated dining zones.</p></div>
+      <div class="svc-card"><svg viewBox="0 0 32 32"><path d="M3 24h26v-9a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3zM6 12V8h20v4M3 27v-3M29 27v-3"/></svg><h3>Master Suites, Kids &amp; WFH</h3><p>Upholstered headboards, space-saving kids bunk rooms and ergonomic IT work-from-home studies.</p></div>
+      <div class="svc-card"><svg viewBox="0 0 32 32"><path d="M8 28V12l8-8 8 8v16zM13 28v-8h6v8M16 4v4"/></svg><h3>Pooja Units &amp; Main Entrances</h3><p>Backlit CNC jaali mandirs, walnut-and-brass main doors and Vastu-thoughtful entrance foyers.</p></div>
+      <div class="svc-card"><svg viewBox="0 0 32 32"><path d="M5 27V6h14v21M5 27h22M23 27V13h4v14M9 11h6M9 16h6M9 21h6"/></svg><h3>Commercial &amp; Bathrooms</h3><p>Clean boutique office fit-outs and modern, easy-maintenance vanity &amp; wet-dry bathroom upgrades.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRINCIPAL DESIGNER & PHILOSOPHY -->
+<section class="phil" id="studio">
+  <div class="wrap split">
+    <div class="phil-frame wipe"><img data-k="foyer" alt="Walnut and brass entrance foyer by Dwell Vista Interior"></div>
+    <div class="reveal">
+      <div class="eyebrow">Studio Philosophy</div>
+      <h2>Practical Indian luxury, <em>personally led</em></h2>
+      <blockquote>"A truly luxury home isn't just photogenic on handover day — it stays effortless to clean, calm to live in, and generous with storage."</blockquote>
+      <p style="color:var(--stone)">Led by principal designer <b>Sonali Jangam</b> from our Wakad studio, Dwell Vista Interior blends architectural warmth with everyday practicality for Pune's modern families.</p>
+      <ul>
+        <li>Easy-maintenance surfaces engineered for busy Hinjewadi &amp; Wakad IT households</li>
+        <li>Smart concealed storage built into beds, foyers, kitchens and ceilings</li>
+        <li>Vastu-compliant layouts for pooja, kitchen and main-door directions, crafted without compromising modern aesthetics</li>
+        <li>Direct personal supervision from 3D visuals right up to key handover</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4-STEP PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">How We Work</div>
+      <h2>A transparent <em>four-step</em> turnkey journey</h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step-card"><b>01</b><h3>Free Site Visit</h3><p>On-site measurements across Wakad, Hinjewadi, Baner &amp; PCMC to understand your flat layout.</p></div>
+      <div class="step-card"><b>02</b><h3>3D Visuals &amp; Itemised Quote</h3><p>Clear 2D/3D renders and a written room-wise material quotation with zero hidden costs.</p></div>
+      <div class="step-card"><b>03</b><h3>Precision Execution</h3><p>Factory-finish BWP / HDHMR woodwork and clean, society-compliant site execution — NOCs and work timings handled with your Wakad or Hinjewadi society.</p></div>
+      <div class="step-card"><b>04</b><h3>Quality Handover</h3><p>Final hardware inspection, deep cleaning and on-schedule move-in handover.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS & AREAS -->
+<section class="testi-sec">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow">4.9★ Rated on Google</div>
+      <h2>Words from <em>Pune homeowners</em></h2>
+    </div>
+    <div class="tg reveal">
+      <figure>
+        <div class="st-row"><div class="st">★★★★★</div><span class="vtag">✓ Verified Google Review</span></div>
+        <blockquote>"Our Wakad flat was handed over exactly on the promised date. Sonali madam's team sorted the society NOC and lift timings themselves, and the BWP plywood wardrobes with soft-close Hettich fittings feel really solid. Highly recommended!"</blockquote>
+        <figcaption><span class="av" aria-hidden="true">PD</span><span class="who"><b>Priya &amp; Rohan Deshmukh</b><small>2BHK Turnkey, Wakad</small></span></figcaption>
+      </figure>
+      <figure>
+        <div class="st-row"><div class="st">★★★★★</div><span class="vtag">✓ Verified Google Review</span></div>
+        <blockquote>"We took possession in Hinjewadi Phase 2 and they turned the bare flat into a move-in-ready home on time. Clear itemised quote, HDHMR kitchen carcass, smart storage in every corner — honestly paisa vasool."</blockquote>
+        <figcaption><span class="av" aria-hidden="true">AK</span><span class="who"><b>Amit Kulkarni</b><small>3BHK Possession Handover, Hinjewadi Phase 2</small></span></figcaption>
+      </figure>
+      <figure>
+        <div class="st-row"><div class="st">★★★★★</div><span class="vtag">✓ Verified Google Review</span></div>
+        <blockquote>"Complete renovation done with zero tension. The backlit Vastu-compliant pooja unit came out beautiful, the kids' study is perfect, and the team handled the society paperwork and delivery on schedule."</blockquote>
+        <figcaption><span class="av" aria-hidden="true">SJ</span><span class="who"><b>Sneha &amp; Nikhil Joshi</b><small>3BHK Renovation &amp; Pooja Unit, Shankar Kalat Nagar, Wakad</small></span></figcaption>
+      </figure>
+    </div>
+    <div class="areas reveal">
+      <span>Wakad</span><span>Bhujbal Chowk</span><span>Hinjewadi Phase 1, 2 &amp; 3</span><span>Baner</span><span>Balewadi</span><span>Tathawade</span><span>Pimple Saudagar</span><span>Punawale</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap faq">
+    <div class="head reveal">
+      <div class="eyebrow">Questions</div>
+      <h2>Everything you'd <em>want to know</em></h2>
+    </div>
+    <div class="reveal">
+      <details><summary>How long does a full turnkey flat interior take?</summary><p>Most 2BHK and 3BHK turnkey projects in Wakad and Hinjewadi are completed within 45–60 days after 3D design and material sign-off.</p></details>
+      <details><summary>How does the free site visit work?</summary><p>Our team visits your flat in Wakad, Hinjewadi or nearby Pune, takes measurements, discusses your family's lifestyle and budget, and shares a clear layout direction plus itemised estimate.</p></details>
+      <details><summary>Are your quotations transparent and itemised?</summary><p>Yes. Every quote lists exact room-wise dimensions, BWP / BWR plywood, HDHMR boards, laminate and acrylic grades and soft-close hardware brands so you know exactly what you pay for.</p></details>
+      <details><summary>Do you coordinate society work permissions?</summary><p>Yes, we guide you with Wakad/Hinjewadi society NOCs and strictly follow permitted work timings and lift protection rules.</p></details>
+      <details><summary>Can I customize finishes to suit my budget?</summary><p>Absolutely. We offer Essential, Premium and Signature Luxury material combinations so you can invest more in high-touch spaces like the kitchen and living room.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="eyebrow" style="color:var(--brass-light)">Visit the Studio</div>
+        <h2>Let's design your <em>next chapter</em></h2>
+        <p style="margin-top:16px">Book a free site visit with Sonali Jangam and the Dwell Vista Interior team in Wakad, Pune.</p>
+        <div class="cta" style="margin-top:26px;opacity:1;transform:none">
+          <a class="btn gold" href="#" data-wa target="_blank" rel="noopener">WhatsApp Studio →</a>
+          <a class="btn light-outline" href="https://www.google.com/maps/search/?api=1&query=The+Address+B+402+Near+Bhujbal+Chowk+Shankar+Kalat+Nagar+Wakad+Pune+411057" target="_blank" rel="noopener">Google Maps Directions</a>
+        </div>
+      </div>
+      <div>
+        <div class="row"><span>Studio Address</span>The Address, B 402, Near Bhujbal Chowk, Shankar Kalat Nagar, Wakad, Pune – 411057</div>
+        <div class="row"><span>Phone &amp; WhatsApp</span><a href="#" data-tel data-phone>+91 95525 35745</a></div>
+        <div class="row"><span>Studio Hours</span>Monday – Saturday, 10:00 AM – 7:00 PM</div>
+        <div class="row"><span>Reputation</span>4.9★ Verified Google Rating</div>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© <span id="yr">2026</span> Dwell Vista Interior. All rights reserved.</span>
+      <span>Wakad · Hinjewadi · Baner · PCMC, Pune</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp & Mobile Action Bar -->
+<a class="wa" href="#" data-wa target="_blank" rel="noopener" aria-label="WhatsApp Dwell Vista Interior">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+</a>
+<div class="bar">
+  <a href="#" data-tel>Call Studio</a>
+  <a href="#" data-wa target="_blank" rel="noopener">WhatsApp Quote</a>
+</div>
+
+<!-- Fullscreen Cinema Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true">
+  <button class="x" id="lbx" aria-label="Close">×</button>
+  <button class="pv" id="lbp" aria-label="Previous">‹</button>
+  <button class="nx" id="lbn" aria-label="Next">›</button>
+  <img id="lbimg" alt="">
+  <div class="cap"><div class="tag" id="lbt"></div><h3 id="lbh"></h3><p id="lbl"></p><a class="btn gold lb-cta" id="lbcta" target="_blank" rel="noopener">Enquire on WhatsApp →</a></div>
+</div>
+
+<script>
+/* ====== EDITABLE CONFIG (Change WA number or add local client photos in images/ folder) ====== */
+const STUDIO_CONFIG = {
+  WA: '919552535745',
+  PHONE_DISPLAY: '+91 95525 35745'
+};
+const WA = STUDIO_CONFIG.WA;
+const DEFAULT_WA_TEXT = 'Hello Dwell Vista Interior, I would like to book a free site visit.';
+const waUrl = text => 'https://wa.me/' + STUDIO_CONFIG.WA + '?text=' + encodeURIComponent(text || DEFAULT_WA_TEXT);
+const telUrl = () => 'tel:+' + STUDIO_CONFIG.WA;
+
+/* Bind every phone / WhatsApp link from the single config */
+document.querySelectorAll('[data-wa]').forEach(a => { a.href = waUrl(a.dataset.waText); });
+document.querySelectorAll('[data-tel]').forEach(a => { a.href = telUrl(); });
+document.querySelectorAll('[data-phone]').forEach(a => { a.textContent = STUDIO_CONFIG.PHONE_DISPLAY; });
+
+const PORTFOLIO_IMAGES = {
+  living:   ['https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85'],
+  raw:      ['https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=85'],
+  kitchen1: ['https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?auto=format&fit=crop&w=1400&q=85'],
+  master:   ['https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85'],
+  kids:     ['images/kids.webp', 'images/kids.jpg', 'images/kids.png', 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=85'],
+  pooja:    ['images/pooja.png', 'images/pooja.jpg', 'images/pooja.webp', 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85'],
+  foyer:    ['https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85'],
+  kitchen2: ['images/kitchen-white.png', 'images/kitchen-white.jpg', 'images/kitchen-white.webp', 'https://images.unsplash.com/photo-1538944570562-2c9cb7857097?auto=format&fit=crop&w=1400&q=85'],
+  study:    ['images/study.webp', 'images/study.jpg', 'images/study.png', 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=85']
+};
+
+const HERO_REELS = [
+  { k: 'living', title: 'Contemporary Living & Dining',       loc: 'Wakad 3BHK · Warm Cove Lighting' },
+  { k: 'pooja',  title: 'Backlit Jaali Pooja Mandir Unit',    loc: 'Hinjewadi 3BHK · Vastu-Compliant Sanctuary' },
+  { k: 'kids',   title: 'Pastel Bunk & Study Kids Bedroom',   loc: 'Wakad Residence · Space-Saving Storage' },
+  { k: 'foyer',  title: 'Walnut & Brass Architectural Foyer', loc: 'Shankar Kalat Nagar · Turnkey Flat' }
+];
+
+const PROJECTS = [
+  { k:'living',   c:'Living & Dining',  t:'Contemporary Living & Dining',         l:'Wakad 3BHK',               n:'Sage palette & layered cove lighting' },
+  { k:'kitchen1', c:'Modular Kitchens', t:'Sage & Gloss White Modular Kitchen',   l:'Hinjewadi Phase 2',        n:'L-shaped utility kitchen with soft-close hardware' },
+  { k:'master',   c:'Bedrooms',         t:'Blush Fluted & Brass Master Suite',    l:'Shankar Kalat Nagar, Wakad', n:'Fluted panelling & brass trims' },
+  { k:'kids',     c:'Kids & Study',     t:'Pastel Bunk & Study Kids Bedroom',     l:'Wakad Residence',          n:'Space-saving built-in storage' },
+  { k:'pooja',    c:'Pooja & Foyer',    t:'Backlit Jaali Pooja Mandir Unit',      l:'Hinjewadi 3BHK',           n:'Vastu-aligned sanctuary' },
+  { k:'foyer',    c:'Pooja & Foyer',    t:'Geometric Walnut & Brass Entrance',    l:'Wakad Apartment Foyer',    n:'Custom veneer & brass detailing' },
+  { k:'kitchen2', c:'Modular Kitchens', t:'Sleek All-White Modular Kitchen',      l:'Baner–Wakad Corridor',     n:'Handleless high-gloss modular finish' },
+  { k:'study',    c:'Kids & Study',     t:'Compact WFH Study & Foyer Console',    l:'Hinjewadi IT-Hub Home',    n:'Dedicated ergonomic work corner' }
+];
+
+const FILTERS = ['All Projects','Living & Dining','Modular Kitchens','Bedrooms','Kids & Study','Pooja & Foyer'];
+
+/* Tries each URL in order; a stale error from a previous src is ignored */
+function setImg(img, key) {
+  const list = PORTFOLIO_IMAGES[key] || [];
+  if (!list.length) return;
+  let i = 0;
+  img.onerror = null;
+  img.onerror = function () {
+    if (this.getAttribute('src') !== list[i]) return;
+    i++;
+    if (i < list.length) { this.src = list[i]; }
+    else { this.onerror = null; }
+  };
+  img.src = list[0];
+}
+
+/* Preloader curtain with hard failsafe (never stalls on slow 4G) */
+let curtainOpen = false;
+function openCurtain() {
+  if (curtainOpen) return;
+  curtainOpen = true;
+  document.getElementById('preloader').classList.add('done');
+  document.body.classList.add('ready');
+}
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => setTimeout(openCurtain, 800));
+} else {
+  setTimeout(openCurtain, 800);
+}
+setTimeout(openCurtain, 1500);
+
+/* Scroll progress bar + solid header + subtle hero parallax */
+const hdr = document.getElementById('hdr');
+const pbar = document.getElementById('pbar');
+const heroSlidesEl = document.getElementById('heroSlides');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let scrollTick = false;
+function onScroll() {
+  scrollTick = false;
+  const y = window.scrollY;
+  hdr.classList.toggle('solid', y > 40);
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  pbar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+  if (!reduceMotion && y < window.innerHeight) {
+    heroSlidesEl.style.transform = 'translate3d(0,' + (y * 0.12).toFixed(1) + 'px,0)';
+  }
+}
+window.addEventListener('scroll', () => {
+  if (!scrollTick) { scrollTick = true; requestAnimationFrame(onScroll); }
+}, { passive: true });
+onScroll();
+
+/* Hero Cinematic Ken Burns Slideshow */
+const heroSlides = document.getElementById('heroSlides');
+const reelBars = document.getElementById('reelBars');
+let hIdx = 0, hTimer;
+HERO_REELS.forEach((r, i) => {
+  const d = document.createElement('div');
+  d.className = 'hero-slide' + (i === 0 ? ' active' : '');
+  const im = document.createElement('img');
+  im.alt = r.title;
+  setImg(im, r.k);
+  d.appendChild(im);
+  heroSlides.appendChild(d);
+
+  const b = document.createElement('div');
+  b.className = 'reel-bar';
+  b.innerHTML = '<i></i>';
+  b.onclick = () => { goHero(i); restartHero(); };
+  reelBars.appendChild(b);
+});
+
+function goHero(idx) {
+  hIdx = idx % HERO_REELS.length;
+  [...heroSlides.children].forEach((s, i) => s.classList.toggle('active', i === hIdx));
+  [...reelBars.children].forEach((b, i) => {
+    b.classList.remove('active', 'done');
+    if (i < hIdx) b.classList.add('done');
+    if (i === hIdx) { void b.offsetWidth; b.classList.add('active'); }
+  });
+  document.getElementById('reelCount').textContent = '0' + (hIdx + 1) + ' / 0' + HERO_REELS.length;
+  document.getElementById('reelName').textContent = HERO_REELS[hIdx].title;
+  document.getElementById('reelLoc').textContent = HERO_REELS[hIdx].loc;
+}
+function restartHero() { clearInterval(hTimer); hTimer = setInterval(() => goHero(hIdx + 1), 6000); }
+goHero(0);
+restartHero();
+
+/* Auto-scrolling Filmstrip Reel (duplicated for seamless infinite loop) */
+const filmTrack = document.getElementById('filmTrack');
+[...PROJECTS, ...PROJECTS].forEach((p, idx) => {
+  const orig = idx % PROJECTS.length;
+  const c = document.createElement('div');
+  c.className = 'film-card';
+  c.innerHTML = '<img alt="' + p.t + '" loading="lazy"><div class="film-cap"><small>' + p.c + '</small><h3>' + p.t + '</h3><span>' + p.l + '</span></div>';
+  setImg(c.querySelector('img'), p.k);
+  c.onclick = () => openLb(orig);
+  filmTrack.appendChild(c);
+});
+
+/* Before / After Transformation Slider */
+const baRange = document.getElementById('baRange');
+const baBefore = document.getElementById('baBefore');
+const baHandle = document.getElementById('baHandle');
+const baBox = document.getElementById('baBox');
+function syncBaWidth() {
+  const beforeImg = baBefore.querySelector('img');
+  if (beforeImg) beforeImg.style.width = baBox.offsetWidth + 'px';
+}
+baRange.addEventListener('input', e => {
+  const v = e.target.value + '%';
+  baBefore.style.width = v;
+  baHandle.style.left = v;
+});
+document.addEventListener('DOMContentLoaded', syncBaWidth);
+window.addEventListener('load', syncBaWidth);
+window.addEventListener('resize', syncBaWidth);
+baBefore.querySelector('img').addEventListener('load', syncBaWidth);
+if ('ResizeObserver' in window) new ResizeObserver(syncBaWidth).observe(baBox);
+syncBaWidth();
+
+/* Bind static data-k images */
+document.querySelectorAll('img[data-k]').forEach(i => setImg(i, i.dataset.k));
+
+/* Portfolio Grid & Filter Pills */
+const grid = document.getElementById('grid');
+const pills = document.getElementById('pills');
+PROJECTS.forEach((p, i) => {
+  const b = document.createElement('button');
+  b.className = 'card reveal';
+  b.dataset.c = p.c;
+  b.innerHTML = '<div class="ph"><img alt="' + p.t + '" loading="lazy"></div><small>' + p.c + '</small><h3>' + p.t + '</h3><p>' + p.l + '</p>';
+  setImg(b.querySelector('img'), p.k);
+  b.onclick = () => openLb(i);
+  grid.appendChild(b);
+});
+FILTERS.forEach((f, i) => {
+  const b = document.createElement('button');
+  b.className = 'pill' + (i ? '' : ' on');
+  b.textContent = f;
+  b.onclick = () => {
+    pills.querySelectorAll('.pill').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    grid.querySelectorAll('.card').forEach(c => c.classList.toggle('hide', i > 0 && c.dataset.c !== f));
+  };
+  pills.appendChild(b);
+});
+
+/* Fullscreen Lightbox */
+const lb = document.getElementById('lb');
+let cur = 0;
+function showLb() {
+  const p = PROJECTS[cur];
+  const im = document.getElementById('lbimg');
+  setImg(im, p.k);
+  im.alt = p.t;
+  document.getElementById('lbt').textContent = p.c + ' · ' + (cur + 1) + ' / ' + PROJECTS.length;
+  document.getElementById('lbh').textContent = p.t;
+  document.getElementById('lbl').textContent = p.l + ' · ' + p.n;
+  document.getElementById('lbcta').href = waUrl('Hello Dwell Vista Interior, I loved the "' + p.t + '" (' + p.l + ') design. I would like a free site visit.');
+}
+function openLb(i) { cur = i; showLb(); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+function stepLb(d) { cur = (cur + d + PROJECTS.length) % PROJECTS.length; showLb(); }
+document.getElementById('lbx').onclick = closeLb;
+document.getElementById('lbp').onclick = () => stepLb(-1);
+document.getElementById('lbn').onclick = () => stepLb(1);
+lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb();
+  if (e.key === 'ArrowLeft') stepLb(-1);
+  if (e.key === 'ArrowRight') stepLb(1);
+});
+
+/* Pune Turnkey Cost Estimator */
+const TYPES = { '2 BHK':[5.5,7.5], '3 BHK':[7.5,10], '4 BHK / Villa':[11,15], 'Modular Kitchen Only':[1.8,3], 'Commercial / Office':[6,9] };
+const LOCS  = { 'Wakad':1, 'Hinjewadi Phase 1–3':1, 'Baner / Balewadi':1.1, 'Tathawade / Punawale':.95, 'Pimple Saudagar / PCMC':.95 };
+const TIERS = {
+  'Essential':        [1,   'Clean branded laminates, soft-close hardware & smart everyday storage'],
+  'Premium':          [1.5, 'High-gloss acrylic, fluted panels, layered cove lighting & custom units'],
+  'Signature Luxury': [2.1, 'Natural veneer, PU polish, brushed brass accents & bespoke architectural woodwork']
+};
+const INFO = {
+  '2 BHK':['≈ 800–1,100 sq ft · 45 days',['Kitchen','Living','2 Bedrooms','Pooja']],
+  '3 BHK':['≈ 1,200–1,600 sq ft · 50–55 days',['Kitchen','Living','3 Bedrooms','Pooja','Foyer']],
+  '4 BHK / Villa':['≈ 1,800–3,000 sq ft · 60+ days',['Kitchen','Living','4 Bedrooms','Pooja','Study','Foyer']],
+  'Modular Kitchen Only':['Kitchen only · 20–25 days',['Base & wall units','Hardware','Chimney-ready']],
+  'Commercial / Office':['≈ 600–1,500 sq ft · 40–50 days',['Workstations','Cabin','Reception','Lighting']]
+};
+const sel = { type:'3 BHK', loc:'Wakad', tier:'Premium' };
+const maps = { type:TYPES, loc:LOCS, tier:TIERS };
+const r5 = n => (Math.round(n * 2) / 2).toString();
+const priceEl = document.getElementById('price');
+
+function renderEst(animate) {
+  document.querySelectorAll('.opts[data-s]').forEach(w => {
+    const s = w.dataset.s;
+    if (!w.children.length) {
+      Object.keys(maps[s]).forEach(k => {
+        const b = document.createElement('button');
+        b.className = 'opt';
+        b.textContent = k;
+        b.onclick = () => { sel[s] = k; renderEst(true); };
+        w.appendChild(b);
+      });
+    }
+    [...w.children].forEach(b => b.classList.toggle('on', b.textContent === sel[s]));
+  });
+  document.getElementById('tierd').textContent = TIERS[sel.tier][1];
+  const b = TYPES[sel.type], m = LOCS[sel.loc] * TIERS[sel.tier][0];
+  const txt = '₹' + r5(b[0] * m) + 'L – ₹' + r5(b[1] * m) + 'L';
+  priceEl.textContent = txt;
+  const I = INFO[sel.type];
+  document.getElementById('estMeta').textContent = I[0];
+  document.getElementById('estScope').innerHTML = I[1].map(x => '<span>' + x + '</span>').join('');
+  if (animate) {
+    priceEl.classList.add('bump');
+    setTimeout(() => priceEl.classList.remove('bump'), 260);
+  }
+  const msg = 'Hello Dwell Vista Interior, I would like a free site visit.\n\nProperty: ' + sel.type + '\nLocation: ' + sel.loc + '\nTimeline / Area: ' + I[0] + '\nFinish Tier: ' + sel.tier + '\nEstimated Range: ' + txt + '\n\nPlease get in touch.';
+  document.getElementById('sendwa').href = waUrl(msg);
+}
+renderEst(false);
+
+/* Scroll Reveals + Count-Up Numbers */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('.cnt').forEach(el => {
+    if (el.dataset.done) return;
+    el.dataset.done = '1';
+    const target = parseFloat(el.dataset.to);
+    const dec = parseInt(el.dataset.dec, 10);
+    const dur = 1200, start = performance.now();
+    (function tick(now) {
+      const p = Math.min(1, (now - start) / dur);
+      const val = target * (1 - Math.pow(1 - p, 3));
+      el.textContent = dec ? val.toFixed(dec) : Math.round(val);
+      if (p < 1) requestAnimationFrame(tick);
+    })(start);
+  });
+  io.unobserve(e.target);
+}), { threshold: .12 });
+document.querySelectorAll('.reveal, .wipe').forEach(el => io.observe(el));
+
+/* Reel card tap + lightbox swipe */
+document.querySelector('.reel-hud').addEventListener('click', e => { if (e.target.closest('.reel-bar')) return; goHero(hIdx + 1); restartHero(); });
+let tx = 0;
+lb.addEventListener('touchstart', e => { tx = e.changedTouches[0].clientX; }, { passive: true });
+lb.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) stepLb(d > 0 ? -1 : 1); }, { passive: true });
+
+/* Mobile Menu & Year */
+const dr = document.getElementById('drawer');
+const burger = document.getElementById('burger');
+function setDrawer(open) {
+  dr.classList.toggle('open', open);
+  burger.classList.toggle('open', open);
+  burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+burger.onclick = () => setDrawer(!dr.classList.contains('open'));
+dr.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setDrawer(false)));
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
